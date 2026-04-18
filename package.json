@@ -3,7 +3,7 @@
   "description": "Aplicação web de agendamento para corte de cabelo.",
   "author": "Lucas Passos",
   "scripts": {
-    "server": "json-server --watch server.json --port 3333",
+    "server": "json-server  server.json --port 3333",
     "build": "webpack",
     "dev": "webpack serve"
   },
