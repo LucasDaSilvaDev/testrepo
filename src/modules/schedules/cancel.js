@@ -12,8 +12,7 @@ document.addEventListener("click", async (event) => {
       const isConfirm = confirm("Deseja cancelar o agendamento?")
 
       if (isConfirm) {
-       const { id } = item.dataset
-        await scheduleCancel({ id: +id })
+        await scheduleCancel({ id })
         await schedulesDay()
       }
     }

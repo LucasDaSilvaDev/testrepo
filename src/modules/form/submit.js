@@ -35,10 +35,10 @@ form.onsubmit = async (event) =>{
 
     const when = dayjs(selectedDate.value).add(hour, "hour")
 
-    const id= new Date().getTime()
+   //removi algo aqui const id = new Date().getTime()
 
      await scheduleNew({
-      id,
+     // id,
       name,
       when,
     })
